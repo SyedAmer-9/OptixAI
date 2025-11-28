@@ -1,0 +1,3 @@
+flask
+zcatalyst_sdk
+requests

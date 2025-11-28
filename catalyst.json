@@ -1,0 +1,14 @@
+{
+  "functions": {
+    "targets": [
+      "vision_backend",
+      "net_vision_us_function",
+      "process_image"
+    ],
+    "ignore": [],
+    "source": "functions"
+  },
+  "client": {
+    "source": "client"
+  }
+}

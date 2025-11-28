@@ -1,0 +1,11 @@
+{
+	"deployment": {
+		"name": "process_image",
+		"stack": "python_3_9",
+		"type": "basicio",
+		"env_variables": {"MY_API_KEY":"AIzaSyB7g0hxgiNypGmxF02JaXGX-CLSLZ-Wd5M"}
+	},
+	"execution": {
+		"main": "main.py"
+	}
+}

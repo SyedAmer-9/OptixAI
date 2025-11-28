@@ -1,0 +1,9 @@
+{
+  "name": "client",
+  "version": "1.0.0",
+  "homepage": "index.html",
+  "scripts": {
+    "build": "echo 'build script'",
+    "test": "echo 'test script'"
+  }
+}
